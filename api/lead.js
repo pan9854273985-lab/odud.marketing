@@ -109,7 +109,7 @@ export default async function handler(req, res) {
   const resendKey = process.env.RESEND_API_KEY;
   if (resendKey && email && /.+@.+\..+/.test(email)) {
     const isMarketing = ['cc-code.marketing', 'odud.marketing'].some((s) => srcNorm.includes(s));
-    const courseName = isMarketing ? 'Claude Code и Codex для маркетологов' : 'Claude Code для продактов';
+    const courseName = isMarketing ? 'AI-native маркетолог' : 'AI-native продакт';
     const html =
       '<div style="font-family:Arial,Helvetica,sans-serif;font-size:15px;color:#222;line-height:1.6">' +
       '<p>Здравствуйте!</p>' +

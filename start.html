@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Инструкция по установке — CC Code</title>
-  <meta name="description" content="Как установить Claude Code или Codex и начать курс для маркетологов. Пошаговая инструкция для Mac и Windows." />
+  <meta name="description" content="Как установить Claude Code, Codex или Antigravity и начать курс для маркетологов. Пошаговая инструкция для Mac и Windows." />
   <link rel="stylesheet" href="styles-mews.css" />
   <!-- Yandex.Metrika counter -->
   <script type="text/javascript">
@@ -46,6 +46,7 @@
     <div class="env-tabs">
       <button class="env-tab active" data-env="claude" onclick="switchEnv('claude')">🟠 Claude Code</button>
       <button class="env-tab" data-env="codex" onclick="switchEnv('codex')">🟢 Codex</button>
+      <button class="env-tab" data-env="antigravity" onclick="switchEnv('antigravity')">🔵 Antigravity</button>
     </div>
 
     <div class="env-label">Система</div>
@@ -58,7 +59,7 @@
   <!-- Global unpack note -->
   <div style="max-width:820px;margin:0 auto;padding:0 24px;position:relative;z-index:1;">
     <div class="warn-box">
-      <strong>📁 Важно про распаковку.</strong> Внутри папки курса есть <strong>скрытые папки на точку</strong> (<code>.claude</code> или <code>.codex</code>) — там лежат команды курса вроде <code>/go-welcome</code>. По умолчанию они не видны.<br><br>
+      <strong>📁 Важно про распаковку.</strong> Внутри папки курса есть <strong>скрытые папки на точку</strong> (<code>.claude</code>, <code>.codex</code>, <code>.agents</code>) — там лежат команды курса вроде <code>/go-welcome</code>. По умолчанию они не видны.<br><br>
       • <strong>Перемещай и открывай папку целиком</strong> — не перекладывай файлы по одному, иначе скрытые папки потеряются и команды не запустятся.<br>
       • Показать скрытое: <strong>Mac</strong> — в Finder нажми <code>Cmd + Shift + .</code> · <strong>Windows</strong> — Проводник → вкладка «Вид» → отметь «Скрытые элементы».
     </div>
@@ -489,8 +490,8 @@
           <span class="module-time">⏱ ~2 минуты</span>
         </div>
         <h2>Распакуй файлы курса</h2>
-        <p>Скачай <code>pulse-course-codex.zip</code> из закреплённого сообщения в Telegram-канале.</p>
-        <p>Дважды кликни по архиву — он распакуется автоматически. Перемести папку <code>pulse-course-codex</code> в «Документы».</p>
+        <p>Скачай <code>pulse-course.zip</code> из закреплённого сообщения в Telegram-канале.</p>
+        <p>Дважды кликни по архиву — он распакуется автоматически. Перемести папку <code>pulse-course</code> в «Документы».</p>
 
         <div class="module-header" style="margin-top:2.5rem">
           <span class="module-tag">Шаг 4</span>
@@ -498,7 +499,7 @@
         </div>
         <h2>Открой курс</h2>
         <ol>
-          <li>В приложении Codex выбери папку <code>pulse-course-codex</code></li>
+          <li>В приложении Codex выбери папку <code>pulse-course</code></li>
           <li>Убедись что вверху выбран режим <strong>«Local»</strong> — Codex работает на твоём компьютере</li>
           <li>В поле чата напиши <code>$go-welcome</code> и нажми Enter</li>
         </ol>
@@ -593,12 +594,12 @@
       <h2>Скачать курс и начать</h2>
 
       <h3>1. Распакуй файлы курса</h3>
-      <p>Скачай <code>pulse-course-codex.zip</code> из закреплённого сообщения в Telegram-канале.</p>
-      <p>Дважды кликни по архиву — он распакуется. Перемести папку <code>pulse-course-codex</code> в «Документы».</p>
+      <p>Скачай <code>pulse-course.zip</code> из закреплённого сообщения в Telegram-канале.</p>
+      <p>Дважды кликни по архиву — он распакуется. Перемести папку <code>pulse-course</code> в «Документы».</p>
 
       <h3>2. Открой терминал в папке курса</h3>
       <ol>
-        <li>Открой Finder → найди папку <code>pulse-course-codex</code></li>
+        <li>Открой Finder → найди папку <code>pulse-course</code></li>
         <li>Правая кнопка мыши → <strong>«Новый терминал в папке»</strong></li>
       </ol>
 
@@ -609,7 +610,7 @@
 
       <div class="faq-item">
         <div class="faq-q">$go-welcome не распознаётся</div>
-        <div class="faq-a">Убедись что запустил <code>codex</code> именно из папки <code>pulse-course-codex</code>. Команда <code>ls</code> должна показывать файлы курса.</div>
+        <div class="faq-a">Убедись что запустил <code>codex</code> именно из папки <code>pulse-course</code>. Команда <code>ls</code> должна показывать файлы курса.</div>
       </div>
 
       <div class="next-step">
@@ -663,7 +664,7 @@
           <span class="module-time">⏱ ~2 минуты</span>
         </div>
         <h2>Распакуй файлы курса</h2>
-        <p>Скачай <code>pulse-course-codex.zip</code> из Telegram-канала.</p>
+        <p>Скачай <code>pulse-course.zip</code> из Telegram-канала.</p>
         <p>Правая кнопка по архиву → <strong>«Извлечь всё»</strong> → выбери «Документы» → «Извлечь».</p>
 
         <div class="module-header" style="margin-top:2.5rem">
@@ -672,7 +673,7 @@
         </div>
         <h2>Открой курс</h2>
         <ol>
-          <li>В приложении Codex выбери папку <code>pulse-course-codex</code></li>
+          <li>В приложении Codex выбери папку <code>pulse-course</code></li>
           <li>Убедись что выбран режим <strong>«Local»</strong></li>
           <li>В поле чата напиши <code>$go-welcome</code> и нажми Enter</li>
         </ol>
@@ -766,15 +767,15 @@
       <h2>Скачать курс и начать</h2>
 
       <h3>1. Распакуй файлы курса</h3>
-      <p>Скачай <code>pulse-course-codex.zip</code> из Telegram-канала.</p>
+      <p>Скачай <code>pulse-course.zip</code> из Telegram-канала.</p>
       <p>Правая кнопка по архиву → <strong>«Извлечь всё»</strong> → Документы → «Извлечь».</p>
 
       <h3>2. Открой PowerShell в папке курса</h3>
       <ol>
-        <li>Открой папку <code>pulse-course-codex</code> в Проводнике</li>
+        <li>Открой папку <code>pulse-course</code> в Проводнике</li>
         <li>Shift + правая кнопка на пустом месте → <strong>«Открыть окно PowerShell здесь»</strong></li>
       </ol>
-      <div class="info-box">Нет такого пункта? Открой PowerShell из Пуска и введи: <code>cd ~/Documents/pulse-course-codex</code></div>
+      <div class="info-box">Нет такого пункта? Открой PowerShell из Пуска и введи: <code>cd ~/Documents/pulse-course</code></div>
 
       <h3>3. Запусти курс</h3>
       <pre><code>codex</code></pre>
@@ -782,7 +783,7 @@
 
       <div class="faq-item">
         <div class="faq-q">$go-welcome не распознаётся</div>
-        <div class="faq-a">Убедись что запустил <code>codex</code> из папки <code>pulse-course-codex</code>. Команда <code>ls</code> должна показывать файлы курса.</div>
+        <div class="faq-a">Убедись что запустил <code>codex</code> из папки <code>pulse-course</code>. Команда <code>ls</code> должна показывать файлы курса.</div>
       </div>
 
       <div class="next-step">
@@ -798,6 +799,170 @@
     </div><!-- /codex-windows -->
 
   </div><!-- /env-codex -->
+
+  <!-- ═══════════════════ ANTIGRAVITY ═══════════════════ -->
+  <div id="env-antigravity" class="env-content">
+
+    <!-- ══════════════ MAC (Antigravity) ══════════════ -->
+    <div class="os-content active" data-os="mac">
+
+      <div class="method-body" data-method="desktop">
+        <div class="module-header">
+          <span class="module-tag">Шаг 1</span>
+          <span class="module-time">⏱ ~3 минуты</span>
+        </div>
+        <h2>Установи приложение Antigravity</h2>
+        <p>Antigravity это AI-агент от Google: приложение для компьютера. Скачай его с <a href="https://antigravity.google/download" target="_blank" rel="noopener">antigravity.google/download</a> и установи как обычное приложение. Нужна macOS 13 или новее.</p>
+        <p>Начать можно бесплатно: модели Gemini и недельная квота. Для больших модулей удобнее <strong>Google AI Pro</strong>: квота обновляется каждые 5 часов, есть модели Claude.</p>
+        <div class="info-box">Google тоже официально не обслуживает Россию. Если Antigravity пишет, что недоступен в твоей стране, <a href="https://t.me/productodud" target="_blank" rel="noopener">напиши автору курса</a>.</div>
+
+        <div class="module-header" style="margin-top:2.5rem">
+          <span class="module-tag">Шаг 2</span>
+          <span class="module-time">⏱ ~2 минуты</span>
+        </div>
+        <h2>Войди в аккаунт</h2>
+        <p>Открой Antigravity и войди через браузер <strong>личным Google-аккаунтом</strong>. Рабочий аккаунт Google Workspace не подойдёт, нужно 18+. На выборе роли можно нажать <strong>Skip</strong>, потом подтверди «Terms &amp; Data Use».</p>
+
+        <div class="module-header" style="margin-top:2.5rem">
+          <span class="module-tag">Шаг 3</span>
+          <span class="module-time">⏱ ~2 минуты</span>
+        </div>
+        <h2>Распакуй файлы курса</h2>
+        <p>Скачай <code>pulse-course.zip</code> из закреплённого сообщения в Telegram-канале. Это тот же архив, что для Claude Code и Codex.</p>
+        <p>Дважды кликни по архиву, он распакуется автоматически. Перемести папку <code>pulse-course</code> в «Документы».</p>
+
+        <div class="module-header" style="margin-top:2.5rem">
+          <span class="module-tag">Шаг 4</span>
+          <span class="module-time">⏱ ~1 минута</span>
+        </div>
+        <h2>Открой папку курса как проект</h2>
+        <ol>
+          <li>В Antigravity нажми <strong>New Project</strong> → <strong>Add Folder</strong></li>
+          <li>Выбери папку <code>pulse-course</code> целиком, не файлы внутри → <strong>Create</strong></li>
+          <li>В поле ввода напиши <code>/go-welcome</code> и нажми Enter</li>
+        </ol>
+        <p>Курс начнётся автоматически. Модули запускаются так же, как в Claude Code: <code>/go-1-1</code>, <code>/go-1-2</code> и дальше. Весь список видно, если набрать <code>/</code>.</p>
+
+        <h3>Частые проблемы</h3>
+        <table class="docs-table">
+          <thead><tr><th>Ошибка</th><th>Что делать</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><code>/go-welcome</code> не находится</td>
+              <td>Проверь, что в проекте открыта именно папка <code>pulse-course</code>, а не «Документы» или файл из неё. Команды курса лежат в скрытой папке <code>.agents</code>: если её нет, распакуй архив заново и перенеси папку целиком.</td>
+            </tr>
+            <tr>
+              <td>«Недоступно в твоей стране»</td>
+              <td><a href="https://t.me/productodud" target="_blank" rel="noopener">Напиши автору курса</a>.</td>
+            </tr>
+            <tr>
+              <td>Не пускает рабочий аккаунт</td>
+              <td>Нужен личный Google-аккаунт: аккаунты Google Workspace не подходят.</td>
+            </tr>
+            <tr>
+              <td>Агент остановился и пишет про лимит</td>
+              <td>Это лимит, а не поломка. Остаток виден в выборе модели и в Settings → Models. Подожди обновления (5 часов на Google AI Pro, неделя на бесплатном тарифе) или перейди на тариф выше. Файлы курса никуда не денутся.</td>
+            </tr>
+            <tr>
+              <td>🥚 Ничего не помогает</td>
+              <td>Набери в Antigravity <code>/antigravity-guide</code> и опиши, что происходит: агент ответит по документации Antigravity. Не помогло: <a href="https://t.me/productodud" target="_blank" rel="noopener">напиши автору курса</a>.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="next-step">
+          <div class="next-step-text">
+            <h3>Готово, начинаем курс</h3>
+            <p>Antigravity проведёт тебя через онбординг: расскажет, как устроен курс, как возвращаться, и убедится, что всё готово. Займёт 5 минут.</p>
+          </div>
+          <a href="https://telegram.me/tribute/app?startapp=sSYP" onclick="ym(108214180,'reachGoal','onclick')" class="btn-white" target="_blank" rel="noopener">Купить курс →</a>
+        </div>
+      </div><!-- /antigravity-mac -->
+
+    </div><!-- /antigravity-mac -->
+
+
+    <!-- ══════════════ WINDOWS (Antigravity) ══════════════ -->
+    <div class="os-content" data-os="windows">
+
+      <div class="method-body" data-method="desktop">
+        <div class="module-header">
+          <span class="module-tag">Шаг 1</span>
+          <span class="module-time">⏱ ~3 минуты</span>
+        </div>
+        <h2>Установи приложение Antigravity</h2>
+        <p>Antigravity это AI-агент от Google: приложение для компьютера. Скачай его с <a href="https://antigravity.google/download" target="_blank" rel="noopener">antigravity.google/download</a> и установи как обычное приложение. Нужна Windows 10 или 11, 64-bit.</p>
+        <p>Начать можно бесплатно: модели Gemini и недельная квота. Для больших модулей удобнее <strong>Google AI Pro</strong>: квота обновляется каждые 5 часов, есть модели Claude.</p>
+        <div class="info-box">Google тоже официально не обслуживает Россию. Если Antigravity пишет, что недоступен в твоей стране, <a href="https://t.me/productodud" target="_blank" rel="noopener">напиши автору курса</a>.</div>
+
+        <div class="module-header" style="margin-top:2.5rem">
+          <span class="module-tag">Шаг 2</span>
+          <span class="module-time">⏱ ~2 минуты</span>
+        </div>
+        <h2>Войди в аккаунт</h2>
+        <p>Открой Antigravity и войди через браузер <strong>личным Google-аккаунтом</strong>. Рабочий аккаунт Google Workspace не подойдёт, нужно 18+. На выборе роли можно нажать <strong>Skip</strong>, потом подтверди «Terms &amp; Data Use».</p>
+
+        <div class="module-header" style="margin-top:2.5rem">
+          <span class="module-tag">Шаг 3</span>
+          <span class="module-time">⏱ ~2 минуты</span>
+        </div>
+        <h2>Распакуй файлы курса</h2>
+        <p>Скачай <code>pulse-course.zip</code> из закреплённого сообщения в Telegram-канале. Это тот же архив, что для Claude Code и Codex.</p>
+        <p>Правая кнопка по архиву → <strong>«Извлечь всё»</strong> → выбери «Документы» → «Извлечь».</p>
+        <div class="info-box"><strong>Важно:</strong> не открывай файлы внутри архива напрямую, нужно именно распаковать.</div>
+
+        <div class="module-header" style="margin-top:2.5rem">
+          <span class="module-tag">Шаг 4</span>
+          <span class="module-time">⏱ ~1 минута</span>
+        </div>
+        <h2>Открой папку курса как проект</h2>
+        <ol>
+          <li>В Antigravity нажми <strong>New Project</strong> → <strong>Add Folder</strong></li>
+          <li>Выбери папку <code>pulse-course</code> целиком, не файлы внутри → <strong>Create</strong></li>
+          <li>В поле ввода напиши <code>/go-welcome</code> и нажми Enter</li>
+        </ol>
+        <p>Курс начнётся автоматически. Модули запускаются так же, как в Claude Code: <code>/go-1-1</code>, <code>/go-1-2</code> и дальше. Весь список видно, если набрать <code>/</code>.</p>
+
+        <h3>Частые проблемы</h3>
+        <table class="docs-table">
+          <thead><tr><th>Ошибка</th><th>Что делать</th></tr></thead>
+          <tbody>
+            <tr>
+              <td><code>/go-welcome</code> не находится</td>
+              <td>Проверь, что в проекте открыта именно папка <code>pulse-course</code>, а не «Документы» или файл из неё. Команды курса лежат в скрытой папке <code>.agents</code>: если её нет, распакуй архив заново и перенеси папку целиком.</td>
+            </tr>
+            <tr>
+              <td>«Недоступно в твоей стране»</td>
+              <td><a href="https://t.me/productodud" target="_blank" rel="noopener">Напиши автору курса</a>.</td>
+            </tr>
+            <tr>
+              <td>Не пускает рабочий аккаунт</td>
+              <td>Нужен личный Google-аккаунт: аккаунты Google Workspace не подходят.</td>
+            </tr>
+            <tr>
+              <td>Агент остановился и пишет про лимит</td>
+              <td>Это лимит, а не поломка. Остаток виден в выборе модели и в Settings → Models. Подожди обновления (5 часов на Google AI Pro, неделя на бесплатном тарифе) или перейди на тариф выше. Файлы курса никуда не денутся.</td>
+            </tr>
+            <tr>
+              <td>🥚 Ничего не помогает</td>
+              <td>Набери в Antigravity <code>/antigravity-guide</code> и опиши, что происходит: агент ответит по документации Antigravity. Не помогло: <a href="https://t.me/productodud" target="_blank" rel="noopener">напиши автору курса</a>.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="next-step">
+          <div class="next-step-text">
+            <h3>Готово, начинаем курс</h3>
+            <p>Antigravity проведёт тебя через онбординг: расскажет, как устроен курс, как возвращаться, и убедится, что всё готово. Займёт 5 минут.</p>
+          </div>
+          <a href="https://telegram.me/tribute/app?startapp=sSYP" onclick="ym(108214180,'reachGoal','onclick')" class="btn-white" target="_blank" rel="noopener">Купить курс →</a>
+        </div>
+      </div><!-- /antigravity-windows -->
+
+    </div><!-- /antigravity-windows -->
+
+  </div><!-- /env-antigravity -->
+
 
   </div><!-- /docs-container -->
 
